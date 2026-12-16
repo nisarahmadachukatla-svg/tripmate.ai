@@ -1,0 +1,64 @@
+
+# ✈️ TripMate AI – Smart Travel Planner
+
+Explore More. Worry Less. Travel Smarter.
+
+TripMate AI is an AI-powered travel planning website designed to help users discover destinations, plan trips, estimate budgets, and explore travel options.
+
+## 🌐 Live Website
+
+https://vague-trip-mate-flow.base44.app/
+
+## 🚀 Features
+
+- 🤖 AI Trip Planner
+- 💰 Travel Budget Calculator
+- ✈️ Flight Discovery
+- 🏨 Hotel Finder
+- 🌍 Destination Explorer
+- 🌦️ Weather Information
+- 📱 Responsive Design
+- 🗺️ Travel Inspiration
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## 📁 Project Structure
+
+```text
+tripmate-ai/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## 💻 How to Run
+
+1. Clone this repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+2. Open the project folder.
+
+3. Open `index.html` in your browser.
+
+## 🌐 Live Demo
+
+Visit: https://vague-trip-mate-flow.base44.app/
+
+## 👨‍💻 Project
+
+**TripMate AI**
+
+Explore More. Worry Less. Travel Smarter.
+
+---
+
+© 2026 TripMate AI. All Rights Reserved.
