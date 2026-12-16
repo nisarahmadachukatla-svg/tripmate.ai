@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TripMate AI - Smart Travel Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">✈ TripMate<span>AI</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#destinations">Destinations</a>
+    <a href="#planner">Plan Trip</a>
+  </nav>
+  <a href="#planner" class="nav-btn">Start Planning →</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">✦ YOUR AI TRAVEL COMPANION</span>
+    <h1>Explore More.<br>Worry Less.<br><span>Travel Smarter.</span></h1>
+    <p>
+      Your personal AI travel assistant. Discover destinations,
+      create smart itineraries and plan unforgettable journeys.
+    </p>
+    <div class="hero-buttons">
+      <a href="#planner" class="primary-btn">Plan My Trip →</a>
+      <a href="#features" class="secondary-btn">Explore Features</a>
+    </div>
+    <div class="stats">
+      <div><strong>100+</strong><small>Destinations</small></div>
+      <div><strong>AI</strong><small>Smart Planning</small></div>
+      <div><strong>24/7</strong><small>Travel Support</small></div>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="floating-card">
+      🌍 Your next adventure starts here!
+    </div>
+  </div>
+</section>
+
+<section class="planner-section" id="planner">
+  <div class="section-heading">
+    <span class="tag">SMART TRIP PLANNER</span>
+    <h2>Where do you want to go?</h2>
+    <p>Tell us about your dream trip.</p>
+  </div>
+
+  <form class="planner-form" id="tripForm">
+    <div class="form-group">
+      <label>Destination</label>
+      <input type="text" id="destination" placeholder="Where to? e.g. Goa" required>
+    </div>
+    <div class="form-group">
+      <label>Departure Date</label>
+      <input type="date" id="startDate" required>
+    </div>
+    <div class="form-group">
+      <label>Return Date</label>
+      <input type="date" id="endDate" required>
+    </div>
+    <div class="form-group">
+      <label>Travelers</label>
+      <select id="travelers">
+        <option value="1">1 Traveler</option>
+        <option value="2">2 Travelers</option>
+        <option value="3">3 Travelers</option>
+        <option value="4">4 Travelers</option>
+        <option value="5">5+ Travelers</option>
+      </select>
+    </div>
+    <button type="submit" class="primary-btn full-btn">Create My Trip ✨</button>
+  </form>
+  <div id="tripResult" class="result"></div>
+</section>
+
+<section class="features section" id="features">
+  <div class="section-heading">
+    <span class="tag">WHY TRIPMATE AI?</span>
+    <h2>Everything You Need to Travel</h2>
+    <p>Powerful tools to make every journey easier.</p>
+  </div>
+
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🤖</div>
+      <h3>AI Trip Planner</h3>
+      <p>Create personalized day-by-day travel itineraries.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">💰</div>
+      <h3>Budget Estimator</h3>
+      <p>Estimate your expenses and manage your travel budget.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">✈️</div>
+      <h3>Flight Discovery</h3>
+      <p>Explore flight options for your next destination.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🏨</div>
+      <h3>Hotel Finder</h3>
+      <p>Discover accommodation options for your journey.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🌦️</div>
+      <h3>Weather Updates</h3>
+      <p>Check destination weather before you travel.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🗺️</div>
+      <h3>Explore Destinations</h3>
+      <p>Discover amazing places and hidden travel gems.</p>
+    </div>
+  </div>
+</section>
+
+<section class="destinations section" id="destinations">
+  <div class="section-heading">
+    <span class="tag">TRAVEL INSPIRATION</span>
+    <h2>Popular Destinations</h2>
+    <p>Find inspiration for your next adventure.</p>
+  </div>
+
+  <div class="destination-grid">
+    <div class="destination-card goa">
+      <div class="destination-info">
+        <span>INDIA</span>
+        <h3>Goa</h3>
+        <p>Beaches & sunsets</p>
+      </div>
+    </div>
+    <div class="destination-card bali">
+      <div class="destination-info">
+        <span>INDONESIA</span>
+        <h3>Bali</h3>
+        <p>Nature & relaxation</p>
+      </div>
+    </div>
+    <div class="destination-card paris">
+      <div class="destination-info">
+        <span>FRANCE</span>
+        <h3>Paris</h3>
+        <p>Romance & culture</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="budget-section section">
+  <div class="budget-content">
+    <span class="tag">SMART BUDGETING</span>
+    <h2>Travel More.<br><span>Spend Smarter.</span></h2>
+    <p>Estimate your travel costs and plan a trip that fits your budget.</p>
+    <div class="budget-calculator">
+      <label>Number of travelers</label>
+      <input type="number" id="people" min="1" value="2">
+      <label>Estimated daily cost per person (₹)</label>
+      <input type="number" id="dailyCost" min="0" value="2500">
+      <label>Number of days</label>
+      <input type="number" id="days" min="1" value="5">
+      <button class="primary-btn full-btn" onclick="calculateBudget()">Calculate Budget</button>
+      <div id="budgetResult" class="budget-result">
+        Estimated budget will appear here.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <h2>Your Next Adventure Awaits!</h2>
+  <p>Start planning your dream journey with TripMate AI.</p>
+  <a href="#planner" class="primary-btn">Start Your Journey →</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">✈ TripMate<span>AI</span></a>
+  <p>Explore More. Worry Less. Travel Smarter.</p>
+  <p class="copyright">© 2026 TripMate AI. All rights reserved.</p>
+</footer>
+
+<script>
+  document.getElementById("tripForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const destination = document.getElementById("destination").value;
+    const start = new Date(document.getElementById("startDate").value);
+    const end = new Date(document.getElementById("endDate").value);
+    const travelers = document.getElementById("travelers").value;
+
+    if (end <= start) {
+      alert("Return date must be after departure date.");
+      return;
+    }
+
+    const days = Math.ceil((end - start) / (1000 * 60 * 60 * 24));
+
+    document.getElementById("tripResult").innerHTML =
+      `<h3>🎉 Your trip is ready to plan!</h3>
+       <p>Destination: <strong>${escapeHTML(destination)}</strong></p>
+       <p>Duration: ${days} days</p>
+       <p>Travelers: ${travelers}</p>
+       <p>Start exploring your itinerary and travel options!</p>`;
+  });
+
+  function escapeHTML(value) {
+    return value.replace(/[&<>"']/g, function(char) {
+      return {
+        "&": "&amp;", "<": "&lt;", ">": "&gt;",
+        '"': "&quot;", "'": "&#39;"
+      }[char];
+    });
+  }
+
+  function calculateBudget() {
+    const people = Number(document.getElementById("people").value);
+    const cost = Number(document.getElementById("dailyCost").value);
+    const days = Number(document.getElementById("days").value);
+
+    if (!Number.isInteger(people) || !Number.isInteger(days) ||
+        people < 1 || days < 1 || !Number.isFinite(cost) || cost < 0) {
+      alert("Please enter valid budget details.");
+      return;
+    }
+
+    const total = people * cost * days;
+
+    document.getElementById("budgetResult").innerHTML =
+      "Estimated Total Budget: <strong>₹" +
+      total.toLocaleString("en-IN") + "</strong>";
+  }
+</script>
+
+</body>
+</html>
